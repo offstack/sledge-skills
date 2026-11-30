@@ -1,0 +1,27 @@
+{
+  "name": "sledge",
+  "owner": {
+    "name": "Offstack"
+  },
+  "metadata": {
+    "description": "Shopify persona skills powered by Sledge",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sledge-skills",
+      "description": "Seven Shopify persona skills (CRO, ecommerce manager, merchandiser, DTC brand, store manager, agency, freelancer) that run their work with the Sledge app",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/sledge-cro",
+        "./skills/sledge-ecommerce-manager",
+        "./skills/sledge-merchandiser",
+        "./skills/sledge-dtc-brand",
+        "./skills/sledge-store-manager",
+        "./skills/sledge-agency",
+        "./skills/sledge-freelancer"
+      ]
+    }
+  ]
+}
