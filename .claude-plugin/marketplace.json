@@ -4,8 +4,8 @@
     "name": "Offstack"
   },
   "metadata": {
-    "description": "Shopify persona skills powered by Sledge",
-    "version": "1.0.0"
+    "description": "Shopify skills powered by Sledge",
+    "version": "1.1.0"
   },
   "plugins": [
     {
@@ -21,6 +21,67 @@
         "./skills/sledge-store-manager",
         "./skills/sledge-agency",
         "./skills/sledge-freelancer"
+      ]
+    },
+    {
+      "name": "sledge-tasks",
+      "description": "53 Shopify task skills, one job each (fix zero-result searches, build bundles, read an A/B test, plan peak season…), that run with the Sledge app",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./tasks/add-cart-cross-sell",
+        "./tasks/add-product-page-add-ons",
+        "./tasks/add-quick-filter-chips",
+        "./tasks/audit-ad-traffic-landings",
+        "./tasks/audit-merchandising-rules",
+        "./tasks/build-bundles-from-bought-together",
+        "./tasks/build-monthly-client-report",
+        "./tasks/check-change-impact",
+        "./tasks/check-sledge-tracking",
+        "./tasks/check-stock-risk",
+        "./tasks/compare-feature-users-conversion",
+        "./tasks/convert-returning-visitors",
+        "./tasks/demote-sold-out-products",
+        "./tasks/explain-kpi-change",
+        "./tasks/export-customer-audience",
+        "./tasks/find-buy-again-customers",
+        "./tasks/find-funnel-leak",
+        "./tasks/find-hesitant-shoppers-by-collection",
+        "./tasks/find-products-to-push",
+        "./tasks/find-slow-moving-stock",
+        "./tasks/fix-cart-drawer-drop-off",
+        "./tasks/fix-collection-order",
+        "./tasks/fix-viewed-not-bought-products",
+        "./tasks/fix-zero-result-searches",
+        "./tasks/launch-new-product",
+        "./tasks/measure-sledge-roi",
+        "./tasks/pick-next-best-action",
+        "./tasks/pin-products-for-search-terms",
+        "./tasks/plan-peak-season",
+        "./tasks/raise-average-order-value",
+        "./tasks/read-ab-test-results",
+        "./tasks/recover-sold-out-demand",
+        "./tasks/reorder-filters-by-usage",
+        "./tasks/reply-to-reviews",
+        "./tasks/report-search-demand",
+        "./tasks/review-bundle-performance",
+        "./tasks/schedule-a-sale-campaign",
+        "./tasks/set-cart-progress-goals",
+        "./tasks/set-product-badges",
+        "./tasks/set-recommendation-blocks",
+        "./tasks/set-up-ab-test",
+        "./tasks/set-up-collection-filters",
+        "./tasks/set-up-sledge-on-new-store",
+        "./tasks/style-sledge-widgets-with-code",
+        "./tasks/target-offers-by-country",
+        "./tasks/test-multi-buy-offers",
+        "./tasks/test-product-grid-defaults",
+        "./tasks/tidy-filter-values",
+        "./tasks/translate-sledge-texts",
+        "./tasks/tune-filter-layout",
+        "./tasks/tune-search-ranking",
+        "./tasks/watch-store-live",
+        "./tasks/write-weekly-growth-brief"
       ]
     }
   ]

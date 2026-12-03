@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before and after Sledge</title>
+<style>
+:root{--bg:#fff3c4;--swoosh:#ffd23f;--card:#fff;--ink:#1a1613;--ink2:#57534c;--muted:#6e6960;--line:#e4e0d4;--rail:#d6d1c4;--bad:#8b1a2b;--bad-bg:#fde4e6;--good:#16803c;--good-bg:#ddf5e3;--sun:#ffd23f;--coral:#ff7a59}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1a12;--swoosh:#4a3d10;--card:#23201b;--ink:#f3efe8;--ink2:#cfc8bd;--muted:#a39c90;--line:#3a352f;--rail:#4a453d;--bad:#f2747c;--bad-bg:#3a1d22;--good:#5fcf8d;--good-bg:#173323}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;padding:22px 16px 26px;position:relative;overflow-x:hidden;min-height:100vh}
+.clip{position:absolute;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.swoosh{position:absolute;right:-120px;top:-60px;width:420px;height:420px;border:56px solid var(--swoosh);border-radius:50%;opacity:.9;z-index:0}
+.wrap{max-width:720px;margin:0 auto;position:relative;z-index:1}
+.hook{font-family:"Segoe Print","Bradley Hand","Chalkboard SE","Comic Sans MS",cursive;font-size:30px;line-height:1.25;margin:0 0 4px}
+.hook u{text-decoration:none;background:var(--sun);color:#1a1613;padding:0 6px;border-radius:4px}
+.sub{color:var(--ink2);margin:8px 0 16px;font-size:14px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+@media (max-width:560px){.cols{grid-template-columns:1fr}.hook{font-size:26px}.swoosh{width:300px;height:300px;border-width:40px;right:-140px}}
+.card{background:var(--card);border-radius:16px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(26,22,19,.08);overflow:hidden}
+.top{padding:12px 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.top b{font-size:14px}
+.top small{display:block;color:var(--muted);font-size:12px}
+.pill{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;border:1.5px solid var(--line);color:var(--muted);white-space:nowrap}
+.pill.a{background:var(--sun);border-color:#1a1613;color:#1a1613}
+.tl{list-style:none;margin:0;padding:12px 14px 14px}
+.tl li{position:relative;padding:0 0 12px 26px;transition:opacity .35s ease,transform .35s ease}
+.js .tl li{opacity:0;transform:translateY(6px)}
+.js .tl li.in{opacity:1;transform:none}
+.tl li:before{content:"";position:absolute;left:7px;top:16px;bottom:-2px;width:2px;background:var(--rail)}
+.tl li:last-child{padding-bottom:0}
+.tl li:last-child:before{display:none}
+.dot{position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;border:2px solid var(--rail);background:var(--card)}
+.t{font-size:11.5px;color:var(--muted)}
+.e{font-weight:600;font-size:13.5px}
+.d{font-size:12.5px;color:var(--ink2)}
+.sl{display:inline-block;margin-top:3px;font-size:11px;font-weight:700;background:var(--sun);color:#1a1613;border:1px solid #1a1613;border-radius:5px;padding:0 5px}
+li.bad .dot{border-color:var(--bad);background:var(--bad-bg)}
+li.bad .e{color:var(--bad)}
+li.good .dot{border-color:var(--good);background:var(--good)}
+li.good .e{color:var(--good)}
+.end{margin:0 14px 14px;border-radius:10px;padding:8px 10px;font-weight:700;font-size:13px;transition:opacity .4s ease}
+.js .end{opacity:0}
+.js .end.in{opacity:1}
+.end.bad{background:var(--bad-bg);color:var(--bad)}
+.end.good{background:var(--good-bg);color:var(--good)}
+.row{display:flex;justify-content:flex-end;align-items:center;margin-top:14px;gap:10px;flex-wrap:wrap}
+.foot{font-size:12px;color:var(--muted);margin:0}
+button{font:600 13px system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.tl li,.end{transition:none}}
+</style>
+</head>
+<body>
+<div class="clip" aria-hidden="true"><div class="swoosh"></div></div>
+<div class="wrap">
+  <p class="hook">Same traffic, same collections.<br><u>One guesses. One knows where.</u></p>
+  <p class="sub">Example: conversion is flat and you have one afternoon to fix one collection.</p>
+
+  <div class="cols">
+    <div class="card">
+      <div class="top"><div><b>Weekly fix-up</b><small>This week · 12 collections</small></div><span class="pill">Before</span></div>
+      <ol class="tl" data-tl>
+        <li><span class="dot"></span><div class="t">Mon 10:00</div><div class="e">Pick a collection by gut</div><div class="d">The one with the most products</div></li>
+        <li><span class="dot"></span><div class="t">Mon 14:00</div><div class="e">Rework its banner and copy</div><div class="d">Shoppers there were already buying</div></li>
+        <li class="bad"><span class="dot"></span><div class="t">Fri 17:00</div><div class="e">Nothing moves</div><div class="d">The hesitant shoppers were in another collection</div></li>
+      </ol>
+      <div class="end bad" data-end>✕ A week spent on the wrong page</div>
+    </div>
+
+    <div class="card">
+      <div class="top"><div><b>Weekly fix-up</b><small>This week · 12 collections</small></div><span class="pill a">With Sledge</span></div>
+      <ol class="tl" data-tl>
+        <li><span class="dot"></span><div class="t">Mon 10:00</div><div class="e">Segments read per collection</div><div class="d">Browsers, cart hesitators, price-sensitive vs store</div><span class="sl">shopper intent</span></li>
+        <li><span class="dot"></span><div class="t">Mon 10:05</div><div class="e">&#x27;Dresses&#x27; stands out</div><div class="d">Cart hesitators well above the store share</div><span class="sl">ranked hotspots</span></li>
+        <li class="good"><span class="dot"></span><div class="t">Mon 10:10</div><div class="e">One fix named for it</div><div class="d">A cart drawer change, drafted with the matching skill</div><span class="sl">next step</span></li>
+      </ol>
+      <div class="end good" data-end>✓ The right collection, first</div>
+    </div>
+  </div>
+
+  <div class="row">
+    <button onclick="play()">↻ Replay</button>
+  </div>
+</div>
+<script>
+document.documentElement.className+=' js';
+function play(){
+  var lists=document.querySelectorAll('[data-tl]'),ends=document.querySelectorAll('[data-end]');
+  document.querySelectorAll('.tl li,.end').forEach(function(e){e.classList.remove('in')});
+  var max=0;
+  lists.forEach(function(l){l.querySelectorAll('li').forEach(function(li,i){max=Math.max(max,i);setTimeout(function(){li.classList.add('in')},300+i*650)})});
+  ends.forEach(function(e,i){var n=lists[i].querySelectorAll('li').length;setTimeout(function(){e.classList.add('in')},300+n*650)});
+}
+play();
+</script>
+</body>
+</html>

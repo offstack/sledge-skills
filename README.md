@@ -12,6 +12,8 @@ Skills that let Claude work as a Shopify team member, powered by [Sledge](https:
 | `sledge-agency` | Client stores at an agency |
 | `sledge-freelancer` | Client stores as a freelancer or VA |
 
+Also in this repo: **[53 task skills](tasks/README.md)**, one Shopify job each (fix zero-result searches, build bundles, read an A/B test, plan peak season…). Use a persona skill for a role, a task skill for one job; with both installed, the task skill takes the job.
+
 Each skill runs its work through the Sledge connector. Without it, the skill shows what Sledge can do and how to set it up, and changes nothing.
 
 ## Set up Sledge
@@ -22,7 +24,7 @@ Each skill runs its work through the Sledge connector. Without it, the skill sho
 ## Install a skill in Claude
 
 1. Download the skill you want from [Releases](https://github.com/offstack/sledge-skills/releases) (a `.skill` file).
-2. In Claude, open **Plugins**, choose **Add**, then **Upload plugin**, and pick the file.
+2. In Claude, open **Plugins → Add → Upload plugin** (in some Claude apps: **Customize → Skills → + → Create skill → Upload a skill**) and pick the file.
 3. Make sure the Sledge connector is on in your chat, then ask Claude about your store.
 
 ### Claude Code
@@ -30,6 +32,7 @@ Each skill runs its work through the Sledge connector. Without it, the skill sho
 ```
 /plugin marketplace add offstack/sledge-skills
 /plugin install sledge-skills@sledge
+/plugin install sledge-tasks@sledge
 ```
 
 ## License
