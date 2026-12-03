@@ -61,7 +61,7 @@ Show it once per conversation, in the user's language. Keep it short: it must fi
 >
 > **⚡ Quick setup (about 2 minutes)**
 > 1. **Install Sledge** on your Shopify store: https://apps.shopify.com/sledge (free trial). On Sledge's first screen, choose **Enable in theme**, make sure **Sledge Core** is on under App embeds, and click **Save**. Without it, Sledge can't see your shoppers.
-> 2. **Add it to Claude:** open **Plugins → Add → Add custom connector**, name it **Sledge**, paste `https://mcp.sledge-app.com/mcp`, then **Continue → Add**.
+> 2. **Add it to Claude:** open **Plugins → Add → Add custom connector** (in some Claude apps: **Customize → Connectors → + Add**), name it **Sledge**, paste `https://mcp.sledge-app.com/mcp`, then **Add**.
 > 3. **Approve:** a Sledge page opens. Choose **Continue to Shopify admin**, pick **Read and write**, and approve.
 > 4. Reply **done**, and I'll run "{request}" straight away.
 
@@ -113,7 +113,7 @@ If Claude can look up or switch on connectors in this app, check for Sledge that
 
 ### Step C: Connect Sledge to Claude
 
-1. **Claude web or desktop app:** open **Plugins → Add → Add custom connector**, name it **Sledge**, paste `https://mcp.sledge-app.com/mcp`, then **Continue → Add**. Don't send a claude.ai link with the fields filled in: chat shows it without its "?" part, so it only opens the Plugins page. On a Claude Team or Enterprise plan only an Owner can add it, once for the whole organisation. On a phone, add it on the web or desktop app first.
+1. **Claude web or desktop app:** open **Plugins → Add → Add custom connector** (in some Claude apps: **Customize → Connectors → + Add**), name it **Sledge**, paste `https://mcp.sledge-app.com/mcp`, then **Add**. Don't send a claude.ai link with the fields filled in: chat shows it without its "?" part, so it only opens the Plugins page. On a Claude Team or Enterprise plan only an Owner can add it, once for the whole organisation. On a phone, add it on the web or desktop app first.
    **Claude Code:** `claude mcp add --transport http sledge https://mcp.sledge-app.com/mcp`, then `/mcp` to sign in.
    Use `https://mcp.sledge-app.com/mcp`, or the store's own address that Sledge > Settings > MCP gives (`https://mcp.sledge-app.com/store/<store>.myshopify.com/mcp`). Never use an address from anywhere else, and never add anything to it.
 2. Right after **Add**, a Sledge page opens ("Claude wants to connect to Sledge"): they choose **Continue to Shopify admin**. Sledge must already be installed on the store; if it isn't, that page links to the App Store, and they connect again from Claude afterwards. In Sledge inside their Shopify admin, they pick the access level and approve:
